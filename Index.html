@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Natal! 🎄</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: 'Georgia', serif;
+    padding: 20px;
+  }
+  .carta {
+    background: #fff8e7;
+    max-width: 600px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255,255,255,0.2);
+    position: relative;
+  }
+  .carta::before {
+    content: "🎄";
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 50px;
+  }
+  h1 {
+    color: #b22222;
+    text-align: center;
+  }
+  p {
+    color: #333;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+  .assinatura {
+    text-align: right;
+    margin-top: 30px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+  <div class="carta">
+    <h1>Feliz Natal! ✨</h1>
+    <p>Queridos amigos,</p>
+    <p>Natal é tempo de agradecer, e eu só tenho a agradecer por vocês.</p>
+    <p>Na tristeza ou na alegria, nunca vou me esquecer de cada risada, de cada momento que passamos juntos.</p>
+    <p>Ter amigos como vocês é a melhor coisa que eu poderia ter. Vocês são os melhores pra mim, e eu sou muito grata por isso.</p>
+    <p>Que esse Natal seja cheio de amor, paz, comida boa e muita felicidade pra cada um de vocês.</p>
+    <p class="assinatura">Feliz Natal!!<br>com amor: Ana ❤️</p>
+  </div>
+</body>
+</html>
